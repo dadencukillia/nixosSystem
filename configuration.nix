@@ -46,7 +46,7 @@
      git
   ];
 
-# Limit everything in firewall
+  # Limit everything in firewall
   networking.firewall = {
     allowedTCPPorts = [ ];
     allowedUDPPorts = [ ];
@@ -60,6 +60,9 @@
 
   services.gvfs.enable = true; # Thunar dep
   services.tumbler.enable = true; # Thunar dep
+
+  services.logind.settings.Login.HandleLidSwitch = "ignore";
+  services.logind.settings.Login.HandleLidSwitchDocked = "ignore";
 
   system.stateVersion = "26.05"; # Don't change it
 }
