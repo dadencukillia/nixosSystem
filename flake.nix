@@ -22,11 +22,14 @@
         modules = [
           ./hardware-configuration.nix
           ./configuration.nix
+
           {
             nixpkgs.overlays = [ apple-emoji.overlays.default ];
             nixpkgs.config.allowUnfree = true;
           }
+
           homemanager.nixosModules.home-manager
+
           {
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
@@ -40,7 +43,8 @@
               root = import ./root-home-manager.nix;
             };
           }
-        ];
+        ]
+        ++ nixpkgs.lib.optional (builtins.pathExists ./configuration.private.nix) ./configuration.private.nix;
       };
     };
   };
