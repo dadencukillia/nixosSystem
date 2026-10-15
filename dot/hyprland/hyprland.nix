@@ -39,6 +39,7 @@ in {
     ./hyprpaper.nix
     ./hyprshot.nix
     ./hyprlock.nix
+    ./wayscriber.nix
   ];
 
   # Autostart after login, use root if something went wrong
@@ -77,6 +78,7 @@ in {
         "$mod, S, exec, hyprshot --freeze -m region -o ~/Pictures/Screenshots"
         "$mod SHIFT, S, exec, hyprshot -m output -o ~/Pictures/Screenshots"
         ", PRINT, exec, hyprshot -m output --clipboard-only"
+        "$mod, Z, exec, wayscriber --daemon-toggle"
 
         "$mod SHIFT, X, killactive"
         "$mod SHIFT, M, exit"
@@ -207,6 +209,7 @@ in {
         "wl-paste --type text --watch cliphist store"
         "wl-paste --type image --watch cliphist store"
         "ags run"
+        "wayscriber -d"
       ];
 
       monitor = [
