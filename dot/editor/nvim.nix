@@ -54,6 +54,13 @@
   imports = [ inputs.nvchad.homeManagerModules.default ];
 
   config = {
+    # Use neovim for man manuals viewing
+    home.sessionVariables.MANPAGER = "nvim +Man!";
+
+    # Set as default editor
+    home.sessionVariables.EDITOR = "nvim";
+    programs.zsh.sessionVariables.EDITOR = "nvim";
+
     custom.nvchad = {
       chadrcConfig = [''
         M.base46 = {
