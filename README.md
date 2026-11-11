@@ -11,6 +11,7 @@ My personal NixOS dots
 ## Features
 - Hyprland special keys for apps (like `SUPER+T` for Telegram, `SUPER+F` for Vesktop)
 - `SUPER+A` for clipboard history
+- `SUPER+Z` for overlay drawing
 - Workspaces has their own icons on bar when applications are opened there
 - Music display badge on bar that replaces window titles section when music plays
 - Responsible bar buttons
@@ -27,5 +28,5 @@ My personal NixOS dots
     ```
 2. Change `options.nix` variables values on your own
 3. Type `nixos-rebuild switch --flake "path:/etc/nixos#linuxSystem"` in your terminal (or the tty)
-4. For personal changes your can create the `/etc/nixos/private/private.nix` file
+4. For personal changes your can create the `/etc/nixos/private/private.nix` and `/etc/nixos/configuration.private.nix` files
 5. Enjoy!

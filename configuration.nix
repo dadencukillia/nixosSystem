@@ -49,8 +49,10 @@
   # Limit everything in firewall
   networking.firewall = {
     allowedTCPPorts = [ ];
-    allowedUDPPorts = [ ];
-    allowPing = false;
+    allowedUDPPortRanges = [
+      { from = 50000; to = 65535; }
+    ];
+    allowPing = true;
   };
 
   hardware.bluetooth.enable = true;
