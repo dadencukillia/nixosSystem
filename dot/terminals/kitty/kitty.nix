@@ -16,5 +16,18 @@
       confirm_os_window_close = 0;
       window_padding_width = "15 10 15 10";
     };
+
+    keybindings = {
+      "ctrl+shift+t" = "no-op";
+      "ctrl+shift+q" = "no-op";
+      "ctrl+shift+right" = "no-op";
+      "ctrl+shift+left" = "no-op";
+      "ctrl+shift+." = "no-op";
+      "ctrl+shift+," = "no-op";
+      "f1" = "launch --cwd=current --type=os-window zsh";
+      "f2" = "combine : launch --cwd=current --type=window zellij : nth_window -1 : close_window";
+      "f3" = "launch --cwd=current --type=os-window nvim .";
+      "f4" = "launch --cwd=current --type=background thunar";
+    };
   };
 }
