@@ -7,7 +7,7 @@
 
     settings = {
       add_newline = true;
-      format = ''[▏](fg:#d69826)[󰧞](bold fg:#fb4934)[󰧞](bold fg:#fe8019)[󰧞](bold fg:#b8bb26) $directory
+      format = ''[▏](fg:#d69826)[󰧞](bold fg:#fb4934)[󰧞](bold fg:#fe8019)[󰧞](bold fg:#b8bb26) $directory$git_branch
 [▏](fg:#d69826)$username '';
 
       username = {
@@ -22,6 +22,12 @@
         read_only = ":ro";
         style = "bold white";
         read_only_style = "bold white";
+      };
+
+      git_branch = {
+        format = " [\\($branch(:$remote_branch)\\)]($style)";
+        style = "white";
+        disabled = false;
       };
     };
   };
