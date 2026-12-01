@@ -6,7 +6,7 @@
     attachExistingSession = true;
     exitShellOnExit = true;
     settings = {
-      theme = "catppuccin-mocha";
+      theme = "gruvbox-dark";
       pane_frames = false;
       show_startup_tips = false;
     };
