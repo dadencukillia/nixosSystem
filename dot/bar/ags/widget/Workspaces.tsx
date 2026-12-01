@@ -17,9 +17,11 @@ export default function Workspaces() {
   const icons: Record<string, string> = {
     "zen": "󰖟",
     "thunar": "",
+    "Thunar": "",
     "kitty": "",
     "foot": "",
     "steam": "󰓓",
+    "cinny": "󰘨",
     "": ""
   };
 
