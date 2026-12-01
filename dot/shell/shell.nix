@@ -2,7 +2,7 @@
 
 {
   imports = [
-    ./oh-my-posh.nix
+    ./starship.nix
     ./zsh.nix
     ./zellij.nix
   ];
